@@ -1,10 +1,12 @@
+
+
 # rpi-pcf85063
 Python functions for PCF85063
 
 activate the rtc on CM4 IO-board with adding the line
 dtparam=i2c_vc=on
 
-in /boot/config.txt. After that check with i2cdetect -y 10 if the port is 0x51 active.
+in /boot/config.txt. After that check with i2cdetect -y 10 if address 0x51 is active.
 
 .
 
